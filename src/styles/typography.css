@@ -1,0 +1,92 @@
+/* ---------------------------------
+    Heading
+  ----------------------------------*/
+  /* Main page titles, hero headlines, primary page heading (use once per page) */
+  .text-h1 {
+    @apply text-[48px] font-bold leading-[58px];
+  }
+  
+  /* Major section headings, article titles in listings, feature section titles */
+  .text-h2 {
+    @apply text-[40px] font-bold leading-[48px];
+  }
+  
+  /* Subsection headings, card titles in grids, modal titles, content block headings */
+  .text-h3 {
+    @apply text-[32px] font-bold leading-[40px];
+  }
+  
+  /* Smaller subsection headings, sidebar headings, accordion/tab titles, product names */
+  .text-h4 {
+    @apply text-[28px] font-bold leading-[36px];
+  }
+  
+  /* Minor section dividers, list group headings, form section headers, testimonial names */
+  .text-h5 {
+    @apply text-[24px] font-bold leading-[32px];
+  }
+  
+  /* ---------------------------------
+     Subtitle
+  ----------------------------------*/
+  /* Hero taglines beneath H1, intro paragraphs, section descriptions, important callouts */
+  .text-s1 {
+    @apply text-[18px] font-semibold leading-[28px];
+  }
+  
+  /* Smaller subtitles under H4/H5, card metadata, emphasized body text, list lead-ins */
+  .text-s2 {
+    @apply text-[16px] font-semibold leading-[24px];
+  }
+  
+  /* ---------------------------------
+     Button
+  ----------------------------------*/
+  /* Primary CTAs in hero sections, "Get Started", "Sign Up", large promotional buttons */
+  .text-btn-lg {
+    @apply text-[18px] font-semibold leading-[24px];
+  }
+  
+  /* Standard buttons, form submits, secondary CTAs, default button size */
+  .text-btn-md {
+    @apply text-[16px] font-semibold leading-[22px];
+  }
+  
+  /* Compact buttons in tight spaces, table actions, tags/chips, filter buttons */
+  .text-btn-sm {
+    @apply text-[14px] font-semibold leading-[20px];
+  }
+  
+  /* ---------------------------------
+     Paragraph
+  ----------------------------------*/
+  /* Main body copy (articles, blog posts), product descriptions, primary readable content */
+  .text-p1 {
+    @apply text-[16px] font-normal leading-[26px];
+  }
+  
+  /* Secondary information, sidebar content, compact descriptions, form helper text */
+  .text-p2 {
+    @apply text-[14px] font-normal leading-[22px];
+  }
+  
+  /* ---------------------------------
+     Caption
+  ----------------------------------*/
+  /* Image captions, timestamps, metadata displays, secondary card info, table cells */
+  .text-c1 {
+    @apply text-[12px] font-normal leading-[18px];
+  }
+  
+  /* Fine print, copyright notices, badges/status indicators, legal disclaimers */
+  .text-c2 {
+    @apply text-[10px] font-medium leading-[16px];
+  }
+  
+  /* ---------------------------------
+     Label
+  ----------------------------------*/
+  /* Form field labels, input placeholders, navigation items, tab labels, tags, badges */
+  .text-label {
+    @apply text-[12px] font-medium leading-[18px];
+  }

@@ -1,0 +1,117 @@
+/* ---------------------------------
+   🌐 Table Styles (Custom)
+----------------------------------*/
+
+/* Wrapper for the table to contain overflow */
+.table-wrapper {
+  @apply rounded-lg overflow-hidden border border-border;
+  max-height: calc(100vh - 300px);
+  display: flex;
+  flex-direction: column;
+}
+
+table {
+  @apply w-full text-left;
+  border-collapse: separate;
+  border-spacing: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* -------------------------------
+   Header (Sticky)
+--------------------------------*/
+table:not(.default) thead {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+table thead tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  background-color: var(--color-highlight-row);
+  @apply border rounded-t-lg border-border;
+}
+
+table thead th {
+  @apply px-5 py-4 h-[46px] text-[var(--color-primary-500)] text-base font-bold whitespace-nowrap;
+}
+
+table thead th:first-child {
+  @apply rounded-tl-lg;
+}
+table thead th:last-child {
+  @apply rounded-tr-lg;
+}
+
+/* -------------------------------
+   Body (Scrollable)
+--------------------------------*/
+table:not(.default) tbody {
+  display: block;
+  overflow-y: auto;
+  flex: 1;
+  width: 100%;
+}
+
+table tbody tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  @apply border-b border-x border-border;
+}
+
+table tbody tr:last-child {
+  @apply rounded-b-lg;
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: var(--color-light-grey-50);
+}
+table tbody tr:nth-child(even) {
+  background-color: var(--color-highlight-row) !important;
+}
+
+/* Apply padding, typography & border to both td and th */
+table tbody td,
+table tbody th {
+  @apply px-5 py-4 h-[46px] text-[#17172a] text-base;
+}
+
+/* Remove bottom border on last row */
+table tbody tr:last-child td,
+table tbody tr:last-child th {
+  border-bottom: none;
+}
+
+/* Rounded bottom corners on last row */
+table tbody tr:last-child td:first-child {
+  @apply rounded-bl-lg;
+}
+table tbody tr:last-child td:last-child {
+  @apply rounded-br-lg;
+}
+
+/* -------------------------------
+   Footer
+--------------------------------*/
+table tfoot {
+  display: block;
+  background-color: var(--color-primary-50);
+}
+
+table tfoot tr {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+}
+
+table tfoot td,
+table tfoot th {
+  @apply px-5 py-4 h-[46px] text-[#1e293b] text-base;
+  /* border-top: 1px solid var(--color-border); */
+}

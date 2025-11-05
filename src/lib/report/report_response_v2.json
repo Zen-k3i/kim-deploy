@@ -1,0 +1,869 @@
+{
+  "success": true,
+  "message": "Report generated successfully",
+  "data": {
+    "report_id": "d7264d04-b751-4639-94db-8d185a71f3ac",
+    "title": "Custom Report - All Available Data",
+    "report_type": "custom",
+    "start_date": "2023-01-01",
+    "end_date": "2025-06-30",
+    "is_public": false,
+    "publish_link": null,
+    "pages": [
+      {
+        "page_id": "fb13c2b3-367f-45d5-bf15-c060793f5720",
+        "page_name": "Custom Report",
+        "page_number": 1,
+        "visuals": [
+          {
+            "visual_id": "4e5cc5ee-cca5-4be4-a1ca-77c26ff256be",
+            "title": "Total Sales",
+            "description": "Total revenue from sales",
+            "chart_type": "kpi",
+            "layout": {
+              "x": 0,
+              "y": 0,
+              "w": 3,
+              "h": 2
+            },
+            "data": [
+              {
+                "label": "Total Sales",
+                "value": 74113647617
+              }
+            ]
+          },
+          {
+            "visual_id": "a7cc05d6-0a94-43b5-92e4-20ce9ce13e24",
+            "title": "Total Purchases",
+            "description": "Total spending on purchases",
+            "chart_type": "kpi",
+            "layout": {
+              "x": 3,
+              "y": 0,
+              "w": 3,
+              "h": 2
+            },
+            "data": [
+              {
+                "label": "Total Purchases",
+                "value": 35752746213.76
+              }
+            ]
+          },
+          {
+            "visual_id": "2039d948-ae6b-4522-bc8a-38649e78d7a8",
+            "title": "Profit",
+            "description": "Net profit (Sales - Purchases)",
+            "chart_type": "kpi",
+            "layout": {
+              "x": 6,
+              "y": 0,
+              "w": 3,
+              "h": 2
+            },
+            "data": [
+              {
+                "label": "Profit",
+                "value": 38360901403.24
+              }
+            ]
+          },
+          {
+            "visual_id": "0f81ccd7-3c49-4f4f-b121-16fed448f873",
+            "title": "Net Loss",
+            "description": "Total net loss amount",
+            "chart_type": "kpi",
+            "layout": {
+              "x": 9,
+              "y": 0,
+              "w": 3,
+              "h": 2
+            },
+            "data": [
+              {
+                "label": "Net Loss",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "visual_id": "7ca3b35c-f11a-43b8-8182-744ab80fc7f7",
+            "title": "Revenue vs Spending",
+            "description": "Line chart showing total revenue vs purchase spending",
+            "chart_type": "multiple_line",
+            "x_label": "Period",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 2,
+              "w": 12,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "2023-01-01",
+                "revenue": "1930296018.00",
+                "spending": "955485757.52"
+              },
+              {
+                "label": "2023-02-01",
+                "revenue": "1903548377.00",
+                "spending": "1127518932.77"
+              },
+              {
+                "label": "2023-03-01",
+                "revenue": "2332871787.00",
+                "spending": "1541341071.10"
+              },
+              {
+                "label": "2023-04-01",
+                "revenue": "2159876439.00",
+                "spending": "1112179763.85"
+              },
+              {
+                "label": "2023-05-01",
+                "revenue": "2631932922.00",
+                "spending": "953715473.68"
+              },
+              {
+                "label": "2023-06-01",
+                "revenue": "1755575177.00",
+                "spending": "992281157.84"
+              },
+              {
+                "label": "2023-07-01",
+                "revenue": "2985524843.00",
+                "spending": "1496169927.00"
+              },
+              {
+                "label": "2023-08-01",
+                "revenue": "2309409860.00",
+                "spending": "1119473505.00"
+              },
+              {
+                "label": "2023-09-01",
+                "revenue": "1772828877.00",
+                "spending": "985238387.00"
+              },
+              {
+                "label": "2023-10-01",
+                "revenue": "2222359972.00",
+                "spending": "1191477980.00"
+              },
+              {
+                "label": "2023-11-01",
+                "revenue": "2641633962.00",
+                "spending": "2041740169.00"
+              },
+              {
+                "label": "2023-12-01",
+                "revenue": "3165875777.00",
+                "spending": "1447115575.00"
+              },
+              {
+                "label": "2024-01-01",
+                "revenue": "2045607083.00",
+                "spending": "1508720227.00"
+              },
+              {
+                "label": "2024-02-01",
+                "revenue": "2575072392.00",
+                "spending": "1278500591.00"
+              },
+              {
+                "label": "2024-03-01",
+                "revenue": "2472256906.00",
+                "spending": "1138966972.00"
+              },
+              {
+                "label": "2024-04-01",
+                "revenue": "2465329387.00",
+                "spending": "1184359514.00"
+              },
+              {
+                "label": "2024-05-01",
+                "revenue": "3638961839.00",
+                "spending": "1763916817.00"
+              },
+              {
+                "label": "2024-06-01",
+                "revenue": "1954691504.00",
+                "spending": "626587728.00"
+              },
+              {
+                "label": "2024-07-01",
+                "revenue": "3377131684.00",
+                "spending": "1499813913.00"
+              },
+              {
+                "label": "2024-08-01",
+                "revenue": "2535290426.00",
+                "spending": "1851410180.00"
+              },
+              {
+                "label": "2024-09-01",
+                "revenue": "2392950333.00",
+                "spending": "1020350419.00"
+              },
+              {
+                "label": "2024-10-01",
+                "revenue": "2103940174.00",
+                "spending": "1079406685.00"
+              },
+              {
+                "label": "2024-11-01",
+                "revenue": "2817675377.00",
+                "spending": "1867573561.00"
+              },
+              {
+                "label": "2024-12-01",
+                "revenue": "3143207381.00",
+                "spending": "1257133272.00"
+              },
+              {
+                "label": "2025-01-01",
+                "revenue": "2870760461.00",
+                "spending": "1043614364.00"
+              },
+              {
+                "label": "2025-02-01",
+                "revenue": "1796242313.00",
+                "spending": "716915127.00"
+              },
+              {
+                "label": "2025-03-01",
+                "revenue": "2590661951.00",
+                "spending": "1119100752.00"
+              },
+              {
+                "label": "2025-04-01",
+                "revenue": "3163265743.00",
+                "spending": "858016624.00"
+              },
+              {
+                "label": "2025-05-01",
+                "revenue": "4358868652.00",
+                "spending": "974621768.00"
+              }
+            ]
+          },
+          {
+            "visual_id": "0faf9dbb-3a33-498c-9854-be21362ca5e9",
+            "title": "Revenue vs Spending Narrative",
+            "description": "Annotated insights for the Revenue vs Spending chart",
+            "chart_type": "markdown",
+            "layout": {
+              "x": 0,
+              "y": 32,
+              "w": 12,
+              "h": 6
+            },
+            "markdown_content": "<h2>Revenue and Spending Overview</h2><p><strong>Revenue (Blue Line):</strong></p><ul><li>Trend: Revenue shows an upward trend over time, with mid-year acceleration.</li><li>Insight: Peaks often align with seasonal demand; troughs recover quickly.</li></ul><p><strong>Spending (Green Line):</strong></p><ul><li>Trend: Spending increases steadily but at a slower rate than revenue.</li><li>Insight: Cost control appears effective; the gap to revenue widens.</li></ul><p><strong>Key Takeaways:</strong></p><ul><li><strong>Profitability improves</strong> as revenue growth outpaces spending.</li><li>Watch for <strong>spikes</strong> (opportunities) and <strong>dips</strong> (risks).</li></ul>"
+          },
+          {
+            "visual_id": "a3a9aa98-8f6c-400b-9560-e20f994a9b97",
+            "title": "Net Profit vs Net Loss Narrative",
+            "description": "Narrative for profit vs loss",
+            "chart_type": "markdown",
+            "layout": {
+              "x": 0,
+              "y": 35,
+              "w": 12,
+              "h": 6
+            },
+            "markdown_content": "<h3>Net Profit vs Net Loss — 2023–2025</h3><p>Overall, <strong>net profit consistently exceeds net loss</strong>, showing positive performance across the period. Peaks indicate strong months, while occasional dips remain contained. This pattern suggests the company is maintaining a robust margin overall.</p>"
+          },
+          {
+            "visual_id": "6285ce5c-9ea8-4b9b-b122-a61454693cda",
+            "title": "Top 10 Suppliers by Purchase Amount",
+            "description": "Top 10 suppliers ranked by total purchase spending",
+            "chart_type": "bar",
+            "x_label": "Supplier",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 6,
+              "w": 12,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "㈜LG유플러스",
+                "purchase_amount": 20159495558840.2
+              },
+              {
+                "label": "㈜대한안전기술연구원",
+                "purchase_amount": 10943361261234
+              },
+              {
+                "label": "㈜에이디티캡스 서초지점",
+                "purchase_amount": 6330865564338.98
+              },
+              {
+                "label": "㈜LG유플러스",
+                "purchase_amount": 3753388649509
+              },
+              {
+                "label": "웹케시㈜",
+                "purchase_amount": 362709680366
+              }
+            ]
+          },
+          {
+            "visual_id": "a5b6ce6e-2f47-4612-8ec5-e179cd78bbf2",
+            "title": "Settlement vs Receivables",
+            "description": "Comparison between settled and outstanding sales",
+            "chart_type": "compare_bar",
+            "x_label": "Period",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 10,
+              "w": 12,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "202301",
+                "settled": 277184254020,
+                "receivables": -275253958002
+              },
+              {
+                "label": "202302",
+                "settled": 218793552335,
+                "receivables": -216890003958
+              },
+              {
+                "label": "202303",
+                "settled": 312853334049,
+                "receivables": -310520462262
+              },
+              {
+                "label": "202304",
+                "settled": 294199092802,
+                "receivables": -292039216363
+              },
+              {
+                "label": "202305",
+                "settled": 316356635200,
+                "receivables": -313724702278
+              },
+              {
+                "label": "202306",
+                "settled": 463677769315,
+                "receivables": -461922194138
+              },
+              {
+                "label": "202307",
+                "settled": 422394455381,
+                "receivables": -419408930538
+              },
+              {
+                "label": "202308",
+                "settled": 434695361600,
+                "receivables": -432385951740
+              },
+              {
+                "label": "202309",
+                "settled": 432753884490,
+                "receivables": -430981055613
+              },
+              {
+                "label": "202310",
+                "settled": 496384782478,
+                "receivables": -494162422506
+              },
+              {
+                "label": "202311",
+                "settled": 549146893424,
+                "receivables": -546505259462
+              },
+              {
+                "label": "202312",
+                "settled": 594734076367,
+                "receivables": -591568200590
+              },
+              {
+                "label": "202401",
+                "settled": 683315995539,
+                "receivables": -681270388456
+              },
+              {
+                "label": "202402",
+                "settled": 484271716920,
+                "receivables": -481696644528
+              },
+              {
+                "label": "202403",
+                "settled": 598407674989,
+                "receivables": -595935418083
+              },
+              {
+                "label": "202404",
+                "settled": 782112552574,
+                "receivables": -779647223187
+              },
+              {
+                "label": "202405",
+                "settled": 583228863636,
+                "receivables": -579589901797
+              },
+              {
+                "label": "202406",
+                "settled": 797530391882,
+                "receivables": -795575700378
+              },
+              {
+                "label": "202407",
+                "settled": 706216416754,
+                "receivables": -702839285070
+              },
+              {
+                "label": "202408",
+                "settled": 638078142574,
+                "receivables": -635542852148
+              },
+              {
+                "label": "202409",
+                "settled": 669929526334,
+                "receivables": -667536576001
+              },
+              {
+                "label": "202410",
+                "settled": 748124598080,
+                "receivables": -746020657906
+              },
+              {
+                "label": "202411",
+                "settled": 901976972501,
+                "receivables": -899159297124
+              },
+              {
+                "label": "202412",
+                "settled": 1118073238325,
+                "receivables": -1114930030944
+              },
+              {
+                "label": "202501",
+                "settled": 1096839203448,
+                "receivables": -1093968442987
+              },
+              {
+                "label": "202502",
+                "settled": 961657557425,
+                "receivables": -959861315112
+              },
+              {
+                "label": "202503",
+                "settled": 1495458118183,
+                "receivables": -1492867456232
+              },
+              {
+                "label": "202504",
+                "settled": 1087589259520,
+                "receivables": -1084425993777
+              },
+              {
+                "label": "202505",
+                "settled": 959143829617,
+                "receivables": -954784960965
+              },
+              {
+                "label": "202506",
+                "settled": 1126569862496,
+                "receivables": -1124392391643
+              }
+            ]
+          },
+          {
+            "visual_id": "461b658a-d36d-40ce-9d74-2ff12f0a95e6",
+            "title": "Top 5 Usage: Net Profit vs Net Loss",
+            "description": "Top 5 usages ranked by profit/loss performance",
+            "chart_type": "compare_bar",
+            "x_label": "Usage",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 14,
+              "w": 12,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "매출",
+                "net_profit": 25504021174,
+                "net_loss": 0
+              },
+              {
+                "label": "회사설정매출02",
+                "net_profit": 14806572169,
+                "net_loss": 0
+              },
+              {
+                "label": "매입",
+                "net_profit": 14165038661,
+                "net_loss": 0
+              },
+              {
+                "label": "회사설정매입01",
+                "net_profit": 13474731803,
+                "net_loss": 0
+              },
+              {
+                "label": "회사설정매출01",
+                "net_profit": 12728033048,
+                "net_loss": 0
+              },
+              {
+                "label": "기타수입",
+                "net_profit": 0,
+                "net_loss": 374527780
+              },
+              {
+                "label": "지원금수익",
+                "net_profit": 0,
+                "net_loss": 134500000
+              },
+              {
+                "label": "이자수익",
+                "net_profit": 0,
+                "net_loss": 27194943
+              },
+              {
+                "label": "국고보조금수익",
+                "net_profit": 0,
+                "net_loss": 13210738
+              },
+              {
+                "label": "잡이익",
+                "net_profit": 0,
+                "net_loss": 10177885
+              }
+            ]
+          },
+          {
+            "visual_id": "b28e6bf7-dd07-421d-b86a-c1a4f6dafcdb",
+            "title": "Revenue to Net Profit Waterfall",
+            "description": "Shows how total revenue flows through purchases, expenses, taxes to net profit",
+            "chart_type": "waterfall",
+            "x_label": "Component",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 18,
+              "w": 12,
+              "h": 6
+            },
+            "data": [
+              {
+                "label": "Revenue",
+                "amount": 76291118470
+              },
+              {
+                "label": "Purchases",
+                "amount": -36272129931.76
+              },
+              {
+                "label": "Operational Expenses",
+                "amount": -136191807587
+              },
+              {
+                "label": "Taxes",
+                "amount": -3009965020
+              },
+              {
+                "label": "Other Income",
+                "amount": 0
+              },
+              {
+                "label": "Net Profit",
+                "amount": -99182784068.76001
+              }
+            ]
+          },
+          {
+            "visual_id": "6ebe050f-0672-4fcf-bb4b-0f98c030a01a",
+            "title": "Supply vs Tax",
+            "description": "Stacked bar showing supply amount and related taxes",
+            "chart_type": "stacked_bar",
+            "x_label": "Period",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 14,
+              "w": 12,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "2023-02-01",
+                "supply": 3103862557,
+                "tax": 167204194
+              },
+              {
+                "label": "2023-03-01",
+                "supply": 4857406030,
+                "tax": 204744609
+              },
+              {
+                "label": "2023-04-01",
+                "supply": 3818610096,
+                "tax": 188261029
+              },
+              {
+                "label": "2023-05-01",
+                "supply": 3851065463.4,
+                "tax": 225137393
+              },
+              {
+                "label": "2023-06-01",
+                "supply": 3079346152,
+                "tax": 153985181
+              },
+              {
+                "label": "2023-07-01",
+                "supply": 4846132819,
+                "tax": 263742042
+              },
+              {
+                "label": "2023-08-01",
+                "supply": 4726440377,
+                "tax": 203230516
+              },
+              {
+                "label": "2023-09-01",
+                "supply": 3344019279,
+                "tax": 153116571
+              },
+              {
+                "label": "2023-10-01",
+                "supply": 3837727348,
+                "tax": 195296831
+              },
+              {
+                "label": "2023-11-01",
+                "supply": 5150271780,
+                "tax": 233651645
+              },
+              {
+                "label": "2023-12-01",
+                "supply": 4808238589,
+                "tax": 265871454
+              },
+              {
+                "label": "2024-01-01",
+                "supply": 4125107803,
+                "tax": 175903358
+              },
+              {
+                "label": "2024-02-01",
+                "supply": 4755219022,
+                "tax": 227403361
+              },
+              {
+                "label": "2024-03-01",
+                "supply": 3809535842,
+                "tax": 216753065
+              },
+              {
+                "label": "2024-04-01",
+                "supply": 5025035092,
+                "tax": 207440549
+              },
+              {
+                "label": "2024-05-01",
+                "supply": 6070850579,
+                "tax": 316623839
+              },
+              {
+                "label": "2024-06-01",
+                "supply": 2965398396,
+                "tax": 166095679
+              },
+              {
+                "label": "2024-07-01",
+                "supply": 5758844891,
+                "tax": 290890035
+              },
+              {
+                "label": "2024-08-01",
+                "supply": 4933707387,
+                "tax": 224402420
+              },
+              {
+                "label": "2024-09-01",
+                "supply": 3724442107,
+                "tax": 203345577
+              },
+              {
+                "label": "2024-10-01",
+                "supply": 3557605446,
+                "tax": 174790556
+              },
+              {
+                "label": "2024-11-01",
+                "supply": 5270294528,
+                "tax": 244620702
+              },
+              {
+                "label": "2024-12-01",
+                "supply": 4637017406,
+                "tax": 282782943
+              },
+              {
+                "label": "2025-01-01",
+                "supply": 4343217773,
+                "tax": 194862456
+              },
+              {
+                "label": "2025-02-01",
+                "supply": 3965002115,
+                "tax": 157051569
+              },
+              {
+                "label": "2025-03-01",
+                "supply": 1764479912,
+                "tax": 80069730
+              },
+              {
+                "label": "2025-04-01",
+                "supply": 678008435,
+                "tax": 35152377
+              },
+              {
+                "label": "2025-05-01",
+                "supply": 474738513,
+                "tax": 20341864
+              }
+            ]
+          },
+          {
+            "visual_id": "a90ea9f3-d7ec-44ba-811f-ee6b35059cc2",
+            "title": "Customer Sales Distribution",
+            "description": "Percentage share of sales by top customers and others",
+            "chart_type": "pie",
+            "x_label": "Customer",
+            "y_label": "Amount",
+            "layout": {
+              "x": 0,
+              "y": 24,
+              "w": 6,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "㈜에이디티캡스 서초지점",
+                "value": 56.01
+              },
+              {
+                "label": "㈜대한안전기술연구원",
+                "value": 18.98
+              },
+              {
+                "label": "㈜LG유플러스",
+                "value": 17.29
+              },
+              {
+                "label": "Others",
+                "value": 7.71
+              }
+            ]
+          },
+          {
+            "visual_id": "11d97831-d7fa-44e1-abda-10d71244fe7a",
+            "title": "Payment Status (Paid vs Unpaid)",
+            "description": "Percentage of paid vs unpaid purchases",
+            "chart_type": "donut",
+            "x_label": "Payment Status",
+            "y_label": "Amount",
+            "layout": {
+              "x": 6,
+              "y": 24,
+              "w": 6,
+              "h": 4
+            },
+            "data": [
+              {
+                "label": "Paid",
+                "value": 44.49
+              },
+              {
+                "label": "Unpaid",
+                "value": 55.51
+              }
+            ]
+          },
+          {
+            "visual_id": "51525426-4480-4284-9f86-00991c2a115c",
+            "title": "Top 10 Suppliers with Institute by Outstanding (Unpaid)",
+            "description": "Shows top suppliers with unpaid outstanding balances",
+            "chart_type": "table",
+            "layout": {
+              "x": 0,
+              "y": 28,
+              "w": 12,
+              "h": 5
+            },
+            "columns": ["Supplier", "Outstanding"],
+            "rows": [
+              ["㈜LG유플러스", 161377327700],
+              ["웹케시㈜", 32469937129],
+              ["㈜LG유플러스", -11633131242],
+              ["㈜대한안전기술연구원", -315053366511],
+              ["㈜에이디티캡스 서초지점", -2035589710781]
+            ]
+          },
+          {
+            "visual_id": "18190b68-5661-41a9-8d4d-de58faf7b1e4",
+            "title": "Outstanding Balance Narrative",
+            "description": "Narrative for outstanding suppliers",
+            "chart_type": "markdown",
+            "layout": {
+              "x": 0,
+              "y": 38,
+              "w": 12,
+              "h": 6
+            },
+            "markdown_content": "<h3>Top 10 Suppliers by Outstanding Balance</h3><p>The largest outstanding balance is associated with <strong>㈜LG유플러스</strong>. Overall, outstanding payables are concentrated among a few suppliers. Prioritize collections and payment schedules to reduce risk exposure.</p>"
+          },
+          {
+            "visual_id": "167ad64d-aca1-4df9-ba16-a6adfc9a41d8",
+            "title": "Top Institute by Revenue",
+            "description": "Institutes ranked by total sales revenue",
+            "chart_type": "table",
+            "layout": {
+              "x": 0,
+              "y": 33,
+              "w": 12,
+              "h": 5
+            },
+            "columns": ["Institute", "Revenue"],
+            "rows": [
+              ["㈜에이디티캡스 서초지점", 42745621526],
+              ["㈜대한안전기술연구원", 14475671428],
+              ["㈜LG유플러스", 13186670438],
+              ["㈜LG유플러스", 3035083742],
+              ["웹케시㈜", 2848071336]
+            ]
+          },
+          {
+            "visual_id": "ede05c36-37e0-45f8-a464-69a12ebe5f11",
+            "title": "Top Institutions Narrative",
+            "description": "Narrative for top institutions by revenue",
+            "chart_type": "markdown",
+            "layout": {
+              "x": 0,
+              "y": 44,
+              "w": 12,
+              "h": 6
+            },
+            "markdown_content": "<h3>Top 5 Institutions by Revenue — 2023–2025</h3><p>This table ranks the top institutions by revenue. In 2023–2025, the leading names include <strong>㈜에이디티캡스 서초지점, ㈜대한안전기술연구원, ㈜LG유플러스, ㈜LG유플러스, 웹케시㈜</strong>. Each row lists the institution and the revenue generated.</p>"
+          }
+        ]
+      }
+    ]
+  },
+  "status_code": 201,
+  "timestamp": "2025-11-02T16:14:06.351146"
+}

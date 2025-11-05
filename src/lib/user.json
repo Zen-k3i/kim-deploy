@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "User profile fetched successfully",
+  "data": {
+    "user_id": "ecb9e8d3-4483-45c3-8d59-0865d5bbac3b",
+    "isAdmin": false,
+    "first_name": "Kim",
+    "last_name": "Sonya",
+    "email": "kimsonya1604@gmail.com",
+    "gender": "Female",
+    "profile_image_url": "https://i.pinimg.com/736x/92/98/84/929884ef3310d88418b828cd762af336.jpg",
+    "is_deactivate": false,
+    "is_delete": false,
+    "is_pass_reset": true,
+    "created_at": "2025-10-15T04:57:21.460633",
+    "updated_at": "2025-10-30T03:49:36.902322"
+  },
+  "status_code": 200,
+  "timestamp": "2025-10-30T14:09:26.125188+07:00"
+}

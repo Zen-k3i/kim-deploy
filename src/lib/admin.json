@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "message": "Admin profile fetched successfully",
+  "data": {
+    "isAdmin": true,
+    "first_name": "Boramey",
+    "last_name": "Key",
+    "email": "borameykey1610@gmail.com",
+    "gender": "Male",
+    "profile_image_url": "https://i.pinimg.com/736x/09/32/fd/0932fd792dc4c7743072422779d003c1.jpg",
+    "is_deactivate": false,
+    "is_delete": false,
+    "is_pass_reset": false,
+    "created_at": "2025-01-10T09:00:00.000Z",
+    "updated_at": "2025-10-30T03:49:36.902322Z"
+  },
+  "status_code": 200,
+  "timestamp": "2025-10-30T14:09:26.125188+07:00"
+}
